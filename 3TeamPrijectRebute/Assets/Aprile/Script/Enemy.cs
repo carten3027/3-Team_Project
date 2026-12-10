@@ -10,15 +10,20 @@ public class Enemy : MonoBehaviour
     public float Cool = 0f;
     public bool Touch = false;
     public bool IsAttacking = false;
+    public bool Bomb;
     public GameObject CollidingOBJ;
+    private Animator GolemAnim;
 
+    private void Start()
+    {
+        GolemAnim = GetComponentInChildren<Animator>();
+    }
     private void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.gameObject.CompareTag("Team") || collision.gameObject.CompareTag("OurTower") || collision.gameObject.CompareTag("PlyBarrier"))
         {
             Touch = true;
             CollidingOBJ = collision.gameObject;
-            //Comp = CollidingOBJ.GetComponent<아군 캐릭터 컴포넌트>();  아군 캐릭터 컴포넌트 가져오는 코드
         }
 
     }
@@ -51,12 +56,20 @@ public class Enemy : MonoBehaviour
     IEnumerator EnemyAttack()
     {
         Debug.Log(this.gameObject + "이/가 공격시작");
+        if (this.gameObject.name.Contains("Golem"))
+        {
+            GolemAnim.SetTrigger("AttackTrigger");
+        }
         yield return new WaitForSeconds(Cool);
         if (CollidingOBJ != null)
         {
-            //Comp.Hp -= EnemyAtk;  가져온 아군 컴포넌트에서 HP를 EnemyAtk많큼 줄이기
             IsAttacking = false;
             Debug.Log(this.gameObject.name + "이/가 " + EnemyAtk + "의 데미지로 공격함");
+            if (Bomb == true) // 기어 봄버 전용 1회공격 코드
+            {
+                Debug.Log("부숴짐");
+                Destroy(gameObject);
+            }
         }
     }
 }
