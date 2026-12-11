@@ -13,6 +13,24 @@ public class Unit : MonoBehaviour
         currentHp = unitData.maxHp;
     }
 
+    public bool Touch = false;
+
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.gameObject.CompareTag("EnmBarrier"))
+        {
+            Touch = true;
+        }
+    }
+
+    private void OnTriggerExit2D(Collider2D collision)
+    {
+        if (collision.gameObject.CompareTag("EnmBarrier"))
+        {
+            Touch = false;
+        }
+    }
+
     void Update()
     {
         RaycastHit2D hit = Physics2D.Raycast(transform.position, Vector2.left, unitData.attackRange, enemyLayer);

@@ -10,11 +10,11 @@ GameObject:
   m_Component:
   - component: {fileID: 544698533042851813}
   - component: {fileID: 6342521452670612321}
-  - component: {fileID: 5191350201404457539}
   - component: {fileID: 2514338906036462639}
+  - component: {fileID: 2112789868220280663}
   m_Layer: 0
   m_Name: Kight
-  m_TagString: Untagged
+  m_TagString: Team
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -94,23 +94,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
---- !u!114 &5191350201404457539
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3422598796134597466}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7214ea8b17766f3488eba569e63922ba, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Unit
-  unitData: {fileID: 11400000, guid: 189fe78e6cdbfd946b19b0c70beee35d, type: 2}
-  enemyLayer:
-    serializedVersion: 2
-    m_Bits: 64
-  currentHp: 0
 --- !u!61 &2514338906036462639
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -157,3 +140,21 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!114 &2112789868220280663
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3422598796134597466}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a0681d27a96bb142a8e3f22ac2fc192, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Unit
+  unitData: {fileID: 11400000, guid: cb025abfeb36b1648aa0dd985d6b8d61, type: 2}
+  enemyLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  currentHp: 0
+  Touch: 0

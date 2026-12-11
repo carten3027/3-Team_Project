@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: 7592171079865697915}
   m_Layer: 0
   m_Name: OverClock_tw
-  m_TagString: Untagged
+  m_TagString: OurTower
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0

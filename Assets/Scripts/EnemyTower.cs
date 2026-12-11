@@ -41,8 +41,7 @@ public class EnemyTower : MonoBehaviour
 
     private void Heal_Our()
     {
-        
-        enemy.EnemyHp += 5;
+        Debug.Log("Èú");
     }
 
     private void Use_Barrier()

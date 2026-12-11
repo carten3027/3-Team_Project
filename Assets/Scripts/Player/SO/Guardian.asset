@@ -18,4 +18,4 @@ MonoBehaviour:
   attackPower: 15
   moveSpeed: 5
   attackRange: 1
-  attackDelay: 0
+  attackDelay: 1

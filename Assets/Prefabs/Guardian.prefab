@@ -10,11 +10,11 @@ GameObject:
   m_Component:
   - component: {fileID: 4110747064146242614}
   - component: {fileID: 4469013824620994057}
-  - component: {fileID: 1439534020566439365}
   - component: {fileID: 460151760422614789}
+  - component: {fileID: 418848470507625537}
   m_Layer: 0
   m_Name: Guardian
-  m_TagString: Untagged
+  m_TagString: Team
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -94,23 +94,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
---- !u!114 &1439534020566439365
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8539916425169367726}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7214ea8b17766f3488eba569e63922ba, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Unit
-  unitData: {fileID: 11400000, guid: 098884d9b51ec7f4795ee6c636d0d209, type: 2}
-  enemyLayer:
-    serializedVersion: 2
-    m_Bits: 64
-  currentHp: 0
 --- !u!61 &460151760422614789
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -157,3 +140,21 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!114 &418848470507625537
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8539916425169367726}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a0681d27a96bb142a8e3f22ac2fc192, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Unit
+  unitData: {fileID: 11400000, guid: 4daa264d3b7afb844ae97870cf8553fb, type: 2}
+  enemyLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  currentHp: 0
+  Touch: 0

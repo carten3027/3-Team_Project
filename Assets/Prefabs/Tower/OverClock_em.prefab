@@ -43,10 +43,10 @@ GameObject:
   - component: {fileID: 1213134544982174946}
   - component: {fileID: 5596288257251087206}
   - component: {fileID: 4437723735071195285}
-  - component: {fileID: 368880916216617947}
+  - component: {fileID: -2134126150283171993}
   m_Layer: 0
   m_Name: OverClock_em
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -200,7 +200,7 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
---- !u!114 &368880916216617947
+--- !u!114 &-2134126150283171993
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -214,11 +214,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyTower
   friendTower: {fileID: 0}
   enemy: {fileID: 0}
-  enemy_tower_hp: 0
-  Barrier_Enm: {fileID: 0}
-  Enm_MonoSlime: {fileID: 0}
-  Enm_ShadowHound: {fileID: 0}
-  Enm_IronGolem: {fileID: 0}
-  Enm_DarkSniper: {fileID: 0}
-  Enm_GearBomber: {fileID: 0}
+  enemy_tower_hp: 2000
+  Barrier_Enm: {fileID: 2219611875376621674, guid: 2f4d831bc55fb434088110a80f79a367, type: 3}
+  Enm_MonoSlime: {fileID: 8028963776898253664, guid: 17303468c9c262042b234f7150998d83, type: 3}
+  Enm_ShadowHound: {fileID: 3292839657104934262, guid: 55d68735296515f4a9267bb5783457df, type: 3}
+  Enm_IronGolem: {fileID: 973321272155482727, guid: 9ff3bcd7eb23c554799af042a9afefff, type: 3}
+  Enm_DarkSniper: {fileID: 2396439136224171125, guid: 1c1ca5c37dd0dab438cff86ad19bf1aa, type: 3}
+  Enm_GearBomber: {fileID: 2514221662026430573, guid: 4fe28da7c47281f41988c7d56f458def, type: 3}
   Enm_Boss_ArkZero: {fileID: 0}
